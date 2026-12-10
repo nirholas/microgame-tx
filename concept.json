@@ -2,7 +2,7 @@
   "slug": "microgame-tx",
   "name": "Microgame TX",
   "kind": "art",
-  "description": "Package a tiny HTML game, rules, and provenance as a transaction-sized artifact.",
+  "description": "Static browser tool that wraps pasted text, such as tiny HTML game source, in a SHA-256 hashed JSON envelope (content plus a fixed render label) with a 4,096-byte Solana v1 meter. It runs and validates no game and has no rules or provenance fields.",
   "chain": "Solana",
   "transactionVersion": 1,
   "maxTransactionBytes": 4096,

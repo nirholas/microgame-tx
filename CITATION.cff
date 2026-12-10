@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 message: If you use this software, please cite it as below.
 title: "microgame-tx"
-abstract: "Package a tiny HTML game, rules, and provenance as a transaction-sized artifact."
+abstract: "Static browser tool that wraps pasted text, such as tiny HTML game source, in a SHA-256 hashed JSON envelope (content plus a fixed render label) with a 4,096-byte Solana v1 meter. It runs and validates no game and has no rules or provenance fields."
 repository-code: "https://github.com/nirholas/microgame-tx"
-url: "https://three.ws"
+url: "https://nirholas.github.io/microgame-tx/"
 authors:
   - name: three.ws
     website: "https://three.ws"

@@ -2,7 +2,7 @@
 
 ## Job to be done
 
-Package a tiny HTML game, rules, and provenance as a transaction-sized artifact.
+Wrap pasted text, such as tiny HTML game source, in a hashed JSON envelope and show how it sizes against the 4,096-byte Solana transaction v1 limit. It does not run, validate or package a game.
 
 ## User flow
 
